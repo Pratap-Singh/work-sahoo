@@ -1,0 +1,12 @@
+{
+  "company": [
+    {
+      "name": 1,
+      "empcount": "1",
+      "revenue": "12",
+      "address": "del",
+      "isactive": true,
+      "id": 1
+    }
+  ]
+}
